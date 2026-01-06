@@ -4,9 +4,9 @@ FROM node:22-alpine AS builder
 WORKDIR /app
 COPY package.json ./
 COPY package-lock.json* pnpm-lock.yaml* yarn.lock* ./
-RUN npm install --legacy-peer-deps
+RUN corepack enable && pnpm install --frozen-lockfile
 COPY . .
-RUN npm run build
+RUN pnpm run build
 
 FROM node:22-alpine
 WORKDIR /app
