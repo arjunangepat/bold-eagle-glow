@@ -4,9 +4,9 @@ import React from 'react';
 
 const FeaturedProducts = () => {
   const products = [
-    { id: 1, name: "Organic Dog Food", description: "Nutritious and delicious for your canine friend.", imageUrl: "https://images.unsplash.com/photo-1583511655826-05700d52f4d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1974&q=80" },
-    { id: 2, name: "Interactive Cat Toy", description: "Keeps your feline friend entertained for hours.", imageUrl: "https://images.unsplash.com/photo-1592194996308-7b4387814635?ixlib=rb-4.0.3&auto=format&fit=crop&w=1974&q=80" },
-    { id: 3, name: "Comfortable Pet Bed", description: "The coziest spot for your pet to relax.", imageUrl: "https://images.unsplash.com/photo-1589232016179-65c5c3620207?ixlib=rb-4.0.3&auto=format&fit=crop&w=1974&q=80" },
+    { id: 1, name: "Grain-Free Salmon Dog Food", description: "High-quality, protein-rich food for active dogs.", imageUrl: "https://images.unsplash.com/photo-1583511655826-05700d52f4d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1974&q=80" },
+    { id: 2, name: "Feather Wand Cat Toy", description: "Engaging toy to stimulate your cat's hunting instincts.", imageUrl: "https://images.unsplash.com/photo-1592194996308-7b4387814635?ixlib=rb-4.0.3&auto=format&fit=crop&w=1974&q=80" },
+    { id: 3, name: "Orthopedic Memory Foam Pet Bed", description: "Provides ultimate comfort and support for pets of all ages.", imageUrl: "https://images.unsplash.com/photo-1589232016179-65c5c3620207?ixlib=rb-4.0.3&auto=format&fit=crop&w=1974&q=80" },
   ];
 
   return (
